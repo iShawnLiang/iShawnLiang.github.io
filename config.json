@@ -11,7 +11,7 @@
 	"dayTheme":"light",
 	"nightTheme":"dark_colorblind",
 	"bottomText":"免责声明：网站内容皆原创，非AI，纯属个人观点 ",
-    "GMEEK_VERSION":"last"
+    "GMEEK_VERSION":"last",
 	"style": "<style>#footer2 span:last-child{display:none!important;}</style>",
 "indexStyle": "<style>#footer2 span:last-child{display:none!important;}</style>"
     
